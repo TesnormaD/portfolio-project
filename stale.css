@@ -1,0 +1,88 @@
+nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+background-color: mediumaquamarine;
+}
+nav li{
+    display: inline-block;
+}
+nav a{
+    display: block;
+    padding: 14px 20px;
+    text-decoration: none;
+    color: aliceblue;
+}
+nav a:hover{
+    background-color: blue;
+    text-shadow: green 30;
+}
+.hero{
+    background:linear-gradient(45deg,blue,green);
+    padding: 50px;
+text-align: center;
+}
+.hero img{transform: 0.5s;
+   height: 150px;
+   width: 100px;
+   border-radius:50%;
+}
+.hero h1{
+    text-shadow: blueviolet;
+    padding-bottom: 10px;
+    color: black;
+}
+body{
+    margin: 0px;
+    padding: 0px;
+}
+.hero h2{
+font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+}
+.about{ background: linear-gradient(70deg, green,blue);
+    margin-left: 40px;
+    margin-right: 40px;
+    margin-top: 5px;
+    margin-bottom: 0px;
+    text-align: center;
+    height: 800px;
+}
+.row{
+    display: flex;
+    justify-content: center;
+}
+.col img{
+    border-radius: 50%;
+    padding: 20px;
+}
+.about2{padding: 0;
+    margin: 0;
+    background-color: aqua;
+    display: flex;
+    flex-direction: column;
+}
+.row2{ flex: 1;
+    display: flex;
+    justify-content: center;
+}
+.prjt{
+    background-color: black;
+    margin: 10px;
+}
+.prjt img{
+    height: 300px;
+    width: 300px;
+}
+.about3{
+    background-color: aquamarine;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+}
+.impt{
+    background-color: blueviolet;
+}
+.hero img:hover{
+
+}
